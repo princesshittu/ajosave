@@ -37,8 +37,10 @@ export default async function CirclesPage({ searchParams }: Props) {
         <CircleFilters />
 
         {circles.length === 0 ? (
-          <div className={styles.empty}>
-            <p>No circles found matching your criteria.</p>
+          <div className={styles.empty} role="status" aria-label="No circles found">
+            <span aria-hidden="true" style={{ fontSize: "3rem" }}>🔍</span>
+            <p style={{ fontWeight: "var(--font-semibold)", color: "var(--color-text-primary)" }}>No circles found</p>
+            <p>No circles match your criteria. Try adjusting your filters or create a new one.</p>
             <Link href="/circles" className="btn btn--secondary">Clear all filters</Link>
           </div>
         ) : (

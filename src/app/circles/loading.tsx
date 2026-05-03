@@ -2,7 +2,7 @@ import styles from "./page.module.css";
 
 export default function CirclesLoading() {
   return (
-    <div className={styles.page}>
+    <div className={styles.page} aria-label="Loading circles" aria-busy="true">
       <div className="container">
         <div className={styles.header}>
           <div className="skeleton" style={{ width: 160, height: 32, borderRadius: "var(--radius-md)" }} />
